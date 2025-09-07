@@ -35,8 +35,9 @@
 
 ## Instalation and Setup
 1. Clone the repository 
-git clone <your-repository-link>
-cd <repository-folder>
+git clone https://github.com/Tasmia-create/Campus-Event-Assignment.git
+cd CAMPUS_EVENT_ASSIGNMNET
+cd campus_event_prototype
 
 2. Create Virtual Environment:
 python -m venv venv

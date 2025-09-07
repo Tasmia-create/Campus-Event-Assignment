@@ -1,0 +1,10 @@
+AI Conversation Log
+-------------------
+
+I used ChatGPT to brainstorm and clarify requirements for the Campus Event Management assignment. 
+This includes discussions on project structure, reports, design document, and README formatting.  
+
+Here is the link to the complete conversation:
+https://chatgpt.com/share/68bd3e98-7cbc-8005-a51c-4a0ac34c290e
+
+I referred to AI suggestions but made my own decisions for the final implementation, design, and README writing.
